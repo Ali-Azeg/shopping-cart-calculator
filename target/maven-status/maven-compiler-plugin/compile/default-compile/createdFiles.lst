@@ -1,0 +1,12 @@
+com\company\shoppingcart\dto\AddItemRequest.class
+com\company\shoppingcart\model\Client.class
+com\company\shoppingcart\model\IndividualClient.class
+com\company\shoppingcart\model\ProfessionalClient.class
+com\company\shoppingcart\demo\DemoApplication.class
+com\company\shoppingcart\service\ShoppingCartService.class
+com\company\shoppingcart\ShoppingCartApplication.class
+com\company\shoppingcart\controller\ShoppingCartController.class
+com\company\shoppingcart\model\ShoppingCart.class
+com\company\shoppingcart\dto\CartResponse.class
+com\company\shoppingcart\model\ProductType.class
+com\company\shoppingcart\dto\ClientRequest.class

@@ -1,0 +1,7 @@
+com\company\shoppingcart\controller\ShoppingCartControllerIntegrationTest.class
+com\company\shoppingcart\ShoppingCartApplicationTests.class
+com\company\shoppingcart\service\ShoppingCartServiceTest.class
+com\company\shoppingcart\model\ProductTypeTest.class
+com\company\shoppingcart\model\IndividualClientTest.class
+com\company\shoppingcart\model\ProfessionalClientTest.class
+com\company\shoppingcart\model\ShoppingCartTest.class
